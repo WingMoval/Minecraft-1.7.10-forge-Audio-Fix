@@ -1,0 +1,48 @@
+{
+  "world_entry_to_exit_request_minutes": 62.98215971787771,
+  "launch_intent_to_exit_record_minutes": 64.20351288715999,
+  "launch_interval_limit": "Launch intent precedes actual process creation; exit record follows process exit. Active play time is unknown.",
+  "sound_manager_reload_entries": 7,
+  "reload_entries": [
+    {
+      "timestamp": 1798619416938,
+      "event_id": 6
+    },
+    {
+      "timestamp": 1798619417610,
+      "event_id": 106
+    },
+    {
+      "timestamp": 1798619535595,
+      "event_id": 6054
+    },
+    {
+      "timestamp": 1798619793683,
+      "event_id": 35324
+    },
+    {
+      "timestamp": 1798619815288,
+      "event_id": 36050
+    },
+    {
+      "timestamp": 1798619836904,
+      "event_id": 36348
+    },
+    {
+      "timestamp": 1798619861598,
+      "event_id": 36664
+    }
+  ],
+  "os_thread_range": [
+    71,
+    79
+  ],
+  "rss_bytes_range": [
+    1356029952,
+    2584842240
+  ],
+  "private_bytes_range": [
+    2300493824,
+    3699609600
+  ]
+}

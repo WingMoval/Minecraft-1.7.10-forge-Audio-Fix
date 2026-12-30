@@ -1,0 +1,90 @@
+{
+  "E03": [
+    {
+      "filename": "btj.javap.txt",
+      "sha256": "af0cf3136193f313614096b1aecc1e676b173755b6bb8896d7ebffc04a99ebc7"
+    },
+    {
+      "filename": "btk.javap.txt",
+      "sha256": "3013c5a21c0caf654aaa286cdafcf8636a72838bff5de90c4fae5e0030a4bfe5"
+    },
+    {
+      "filename": "forge-patch-provenance.json",
+      "sha256": "47cbf7d302e6508efaa7f154f072836bd059553113bf4dc510029a058de340b3"
+    }
+  ],
+  "E12": [
+    {
+      "filename": "stdout.log",
+      "sha256": "4dc106bb06de7cc9537b61981aaa3cf4f9b470b34334bee2e5d7b0b41854ba32"
+    },
+    {
+      "filename": "result.json",
+      "sha256": "86443949bc198ab5fa42277bb5baab2697917549d2487fbacc38c45bcabedae0"
+    },
+    {
+      "filename": "AUDIO-REL-01-RUNTIME-REPORT.md",
+      "sha256": "37d82cdf9652ff0083ccaaaf3349abe36228d0736a90555afecdd042b4bbecb6"
+    }
+  ],
+  "E14": [
+    {
+      "filename": "AUDIO-01R.1-CRASH-ANALYSIS.md",
+      "sha256": "ccd4eb34beb4b5a0c6bade62b9e8b02dc8f6b85b10dc341b2b0de2e0b8d54a91"
+    },
+    {
+      "filename": "AUDIO-02.10-INCIDENT.md",
+      "sha256": "16e9d9648f8b12ef75f5a5b624f019fd391847c5b1c0feec545bed5c87cbda2b"
+    }
+  ],
+  "E15": [
+    {
+      "filename": "AUDIO-02.8R-ISSUES.md",
+      "sha256": "f28830303a54d82b9d6453a90fc44e69255d90942e861fe8589d8c7a5032f420"
+    },
+    {
+      "filename": "AUDIO-02.8S-P0-FIX.md",
+      "sha256": "d6d9bebbcb36984cac27c1a0a4e3f49e2e87435c77ca0a16d43c1bee50d47d5a"
+    },
+    {
+      "filename": "AUDIO-02.8S-P1-FIX.md",
+      "sha256": "abc426568ccf43900d9df66dcb47d91f0de07605e4f409fd39504c5095b4756d"
+    },
+    {
+      "filename": "AUDIO-02.8T-FIX-DECISION.md",
+      "sha256": "90d974cc3467249e65d1965f90eee2788bebaf893e43fb638a3dee057138591e"
+    },
+    {
+      "filename": "AUDIO-02.8U-LOCK-GRAPH.md",
+      "sha256": "526a76b902384e29a9d50696e7f8aa6d0475e63f6822dd678632c204b98b8847"
+    }
+  ],
+  "E16": [
+    {
+      "filename": "AUDIO-02.10-SUMMARY.md",
+      "sha256": "ca29d34abd6ceda0a8dca2fc5986f6f197fa52ac57c435c40e92ce13b971cd72"
+    },
+    {
+      "filename": "shutdown.jsonl",
+      "sha256": "05bb6a7d35cb87bf07d7f097f9fa109f9b276dcca92d946bdf62a1d69d5a8ed1"
+    },
+    {
+      "filename": "TECHNICAL.md",
+      "sha256": "223cb28cdfacf25ee5350614f4503cc256f8ce1e1fa78af651c22aef59bb070c"
+    }
+  ],
+  "E18": [
+    {
+      "filename": "launch-intent.json",
+      "sha256": "b7cbc63af9ecf2d7be3bc445e1a85a3a2956eed4117bb9bcc51c22d09fefb7e2"
+    },
+    {
+      "filename": "stages.jsonl",
+      "sha256": "45608b373d266a66e284220ed015682a8b0041023d99fc4cf60096857b3f98b8"
+    },
+    {
+      "filename": "shutdown.jsonl",
+      "sha256": "05bb6a7d35cb87bf07d7f097f9fa109f9b276dcca92d946bdf62a1d69d5a8ed1"
+    }
+  ]
+}

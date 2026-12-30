@@ -1,0 +1,10 @@
+flowchart TD
+  MC[Minecraft client] --> SH[SoundHandler]
+  FR[Forge resource reload] --> RM[Resource manager]
+  RM --> SH
+  SH --> SM[SoundManager]
+  SM --> TL[Sound Library Loader]
+  TL --> PS[Paulscode SoundSystem]
+  PS --> CT[CommandThread / LWJGL library]
+  CT --> LW[LWJGL 2 AL / ALC]
+  LW --> AL[Native OpenAL]

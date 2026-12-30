@@ -1,0 +1,8 @@
+java.lang.IllegalStateException: Only one OpenAL context may be instantiated at any one time.
+    at org.lwjgl.openal.AL.create(AL.java:113)
+    at org.lwjgl.openal.AL.create(AL.java:102)
+    at org.lwjgl.openal.AL.create(AL.java:206)
+    at paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+    at paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+    at paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+    at paulscode.sound.CommandThread.run(CommandThread.java:121)

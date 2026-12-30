@@ -1,0 +1,15 @@
+sequenceDiagram
+  participant C as 客户端线程
+  participant L as 加载线程
+  participant A as LWJGL / OpenAL
+  C->>C: begin, initializing=true
+  C->>L: 启动原有 Runnable
+  L->>A: create
+  C->>C: reload, defer=true, pending=true
+  L->>L: 成功后发布 loaded
+  L->>C: 提交延迟任务
+  C->>C: 检查 generation 并取得执行权
+  C->>A: unload / destroy
+  C->>L: 启动下次初始化
+  L->>A: create
+  Note over C,A: E05 在插桩运行中观测到此路径

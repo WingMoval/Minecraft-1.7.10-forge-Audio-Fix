@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant C as Client thread
+  participant L as Loader 1
+  participant L2 as Loader 2
+  participant A as LWJGL / OpenAL
+  C->>C: load checks loaded=false
+  C->>L: start Runnable 1
+  L->>A: create context
+  Note over L,C: loaded not yet published
+  C->>C: reload, unload sees false (inferred)
+  C->>L2: start Runnable 2 (possible)
+  L2->>A: create while created=true
+  A-->>L2: IllegalStateException
+  Note over L,L2: E02 shows overlap, E04 shows a separate upstream trace

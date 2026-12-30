@@ -1,0 +1,15 @@
+sequenceDiagram
+  participant C as Client thread
+  participant L as Loader
+  participant A as LWJGL / OpenAL
+  C->>C: begin, initializing=true
+  C->>L: start original Runnable
+  L->>A: create
+  C->>C: reload, defer=true, pending=true
+  L->>L: publish loaded after success
+  L->>C: submit deferred task
+  C->>C: check generation and claim ownership
+  C->>A: unload / destroy
+  C->>L: start next initialization
+  L->>A: create
+  Note over C,A: E05 observed this path under instrumentation

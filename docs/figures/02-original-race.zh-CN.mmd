@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant C as 客户端线程
+  participant L as 加载线程 1
+  participant L2 as 加载线程 2
+  participant A as LWJGL / OpenAL
+  C->>C: load 检查 loaded=false
+  C->>L: 启动 Runnable 1
+  L->>A: 创建 Context
+  Note over L,C: loaded 尚未发布
+  C->>C: reload，unload 看到 false（推导）
+  C->>L2: 启动 Runnable 2（可能）
+  L2->>A: created=true 时执行 create
+  A-->>L2: IllegalStateException
+  Note over L,L2: E02 显示重叠，E04 为独立上游记录

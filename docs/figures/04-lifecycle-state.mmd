@@ -1,0 +1,15 @@
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> Initializing: begin / guard
+  Initializing --> Initializing: reload sets pending, advances generation
+  Initializing --> Ready: successful tail, loaded=true
+  Initializing --> Failed: exception / quarantine
+  Ready --> Reloading: claim operation or valid queued generation
+  Reloading --> Initializing: cleanup confirmed, load
+  Reloading --> Failed: cleanup or load failure
+  Ready --> Ready: pending schedules client task
+  Failed --> Failed: automatic retry blocked
+  note right of Ready
+    Conceptual states, pending and ownership
+    are separate from the loaded flag.
+  end note

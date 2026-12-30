@@ -1,0 +1,10 @@
+[
+  {
+    "filename": "TEST-audiofix.LifecycleTest.xml",
+    "sha256": "3bf0eb3b2d522514ea57ecd3c961b3fd1b497f4a035f3381ec9998a8f47e8af9"
+  },
+  {
+    "filename": "TEST-audiofix.SoundManagerTransformerTest.xml",
+    "sha256": "85a6082d1743391ee75b809ca4ba12eeaea5e633de0388987d7f843b9db0efe1"
+  }
+]

@@ -1,0 +1,7 @@
+[AudioFix] patched net/minecraft/client/audio/SoundManager
+[AudioFix] patched net/minecraft/client/audio/SoundManager$1
+OpenAL initialized.
+Sound engine started
+OpenAL initialized.
+Sound engine started
+Stopping!

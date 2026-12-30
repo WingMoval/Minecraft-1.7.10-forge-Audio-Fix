@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "audio-0000.jsonl",
+    "sha256": "d6c80f43b7cb11d2c09fbf2dacd384847794f69311b6cf26cd753a385b5c2d26"
+  },
+  {
+    "filename": "audio-0001.jsonl",
+    "sha256": "9268c9b97f741c72d6e39f3f8e9542c0501a2fb9c67290f57dd7d5833196617d"
+  },
+  {
+    "filename": "audio-0002.jsonl",
+    "sha256": "634d7ee50eaad83bc77f19a20398ce0cbdc8053a867855c2ff0ed723c14415ff"
+  },
+  {
+    "filename": "audio-0003.jsonl",
+    "sha256": "6cd36d95df95f3850dd024195ad5f4780e2ff9192ab073ae30856c21197aa8aa"
+  }
+]

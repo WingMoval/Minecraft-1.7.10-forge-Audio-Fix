@@ -1,0 +1,51 @@
+{
+  "frozen_jar_sha256": "3969d5709c2fd2be9d3b1b4c671d141b072330f6d356bec5160c272c7b574289",
+  "rebuilt_jar_sha256": "35981f3f0ed1813370de01c06ad8cf4a50590f35b084f4d2950e9b9c3eff1015",
+  "entries": {
+    "META-INF/": {
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rebuilt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    "META-INF/MANIFEST.MF": {
+      "frozen_sha256": "efff54eeea6cd0a8f323950059134936df32689b63a444471c54645ce9e4f391",
+      "rebuilt_sha256": "efff54eeea6cd0a8f323950059134936df32689b63a444471c54645ce9e4f391",
+      "identical": true
+    },
+    "audiofix/": {
+      "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rebuilt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    "audiofix/Lifecycle$Access.class": {
+      "frozen_sha256": "87d3a2eb2c580b7159a5db5ff94f1302fc321bdf3f83e11ecacdc46910828a2b",
+      "rebuilt_sha256": "87d3a2eb2c580b7159a5db5ff94f1302fc321bdf3f83e11ecacdc46910828a2b",
+      "identical": true
+    },
+    "audiofix/Lifecycle.class": {
+      "frozen_sha256": "500f357bee74e7ce09d651d64ca2d36c13e9f3e32ff750c0651d37d58106f0d8",
+      "rebuilt_sha256": "500f357bee74e7ce09d651d64ca2d36c13e9f3e32ff750c0651d37d58106f0d8",
+      "identical": true
+    },
+    "audiofix/LoadingPlugin.class": {
+      "frozen_sha256": "34fbda25241968ed6a5af4f6232b6fc720730f6faf7a6ee1a2145de3da425d98",
+      "rebuilt_sha256": "34fbda25241968ed6a5af4f6232b6fc720730f6faf7a6ee1a2145de3da425d98",
+      "identical": true
+    },
+    "audiofix/SoundManagerTransformer$1.class": {
+      "frozen_sha256": "0cbe760ad3bdb769b8da5908ea39b33fef0827441d2f8c0b8ba9028b695a981c",
+      "rebuilt_sha256": "0cbe760ad3bdb769b8da5908ea39b33fef0827441d2f8c0b8ba9028b695a981c",
+      "identical": true
+    },
+    "audiofix/SoundManagerTransformer.class": {
+      "frozen_sha256": "054cb9e27cb595216d7a83c3a78b18fe2e9342937cb9668ef2e93e30c6c6fc55",
+      "rebuilt_sha256": "054cb9e27cb595216d7a83c3a78b18fe2e9342937cb9668ef2e93e30c6c6fc55",
+      "identical": true
+    },
+    "mcmod.info": {
+      "frozen_sha256": "e687e5be74ddc09e1f6a1d2be8ba1bb9eab83b5727166df2b7c91485727e82b6",
+      "rebuilt_sha256": "e687e5be74ddc09e1f6a1d2be8ba1bb9eab83b5727166df2b7c91485727e82b6",
+      "identical": true
+    }
+  }
+}

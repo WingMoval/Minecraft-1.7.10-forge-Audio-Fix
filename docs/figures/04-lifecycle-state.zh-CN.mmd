@@ -1,0 +1,15 @@
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> Initializing: begin / 检查
+  Initializing --> Initializing: reload 设置 pending，推进 generation
+  Initializing --> Ready: 尾部成功，loaded=true
+  Initializing --> Failed: 异常 / 隔离
+  Ready --> Reloading: 取得执行权或有效排队代际
+  Reloading --> Initializing: 确认清理后 load
+  Reloading --> Failed: 清理或加载失败
+  Ready --> Ready: pending 调度客户端任务
+  Failed --> Failed: 阻止自动重试
+  note right of Ready
+    概念状态，pending 和执行权
+    独立于 loaded 标志。
+  end note
