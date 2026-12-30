@@ -1,0 +1,67 @@
+plugins { id 'java' }
+
+group = 'audiofix'
+version = '0.1.0-beta'
+base { archivesName = 'audiofix-1.7.10' }
+
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+
+repositories {
+    maven {
+        url = uri('https://maven.minecraftforge.net')
+        content { includeGroup 'net.minecraftforge' }
+        metadataSources { artifact() }
+    }
+    maven {
+        url = uri('https://libraries.minecraft.net')
+        content { includeGroup 'net.minecraft' }
+        metadataSources { artifact() }
+    }
+    mavenCentral {
+        content {
+            excludeGroup 'net.minecraftforge'
+            excludeGroup 'net.minecraft'
+        }
+    }
+}
+
+dependencies {
+    compileOnly 'net.minecraftforge:forge:1.7.10-10.13.4.1614-1.7.10:universal@jar'
+    compileOnly 'net.minecraft:launchwrapper:1.12@jar'
+    compileOnly 'org.ow2.asm:asm-debug-all:5.0.3'
+    testImplementation 'net.minecraftforge:forge:1.7.10-10.13.4.1614-1.7.10:universal@jar'
+    testImplementation 'net.minecraft:launchwrapper:1.12@jar'
+    testImplementation 'org.ow2.asm:asm-debug-all:5.0.3'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar { manifest { attributes 'FMLCorePlugin': 'audiofix.LoadingPlugin' } }
+
+def fixtureRoot = providers.gradleProperty('audioFixFixtureRoot')
+    .orElse(providers.environmentVariable('AUDIOFIX_FIXTURE_ROOT'))
+def configureFixtures = { Test task ->
+    if (fixtureRoot.isPresent()) task.systemProperty 'laf.root', fixtureRoot.get()
+}
+test {
+    useJUnit { excludeCategories 'audiofix.BytecodeRegression' }
+}
+tasks.register('fullRegression', Test) {
+    description = 'Runs all tests, including the 8 tests requiring authorized external class fixtures.'
+    group = 'verification'
+    testClassesDirs = sourceSets.test.output.classesDirs
+    classpath = sourceSets.test.runtimeClasspath
+    useJUnit()
+    configureFixtures(delegate)
+    doFirst {
+        if (!fixtureRoot.isPresent()) throw new GradleException('Set audioFixFixtureRoot or AUDIOFIX_FIXTURE_ROOT; see TEST-FIXTURES.md')
+        def root = file(fixtureRoot.get())
+        ['AUDIO-02.7R/report/SoundManager-final.class': '30518095abde8713a45cd2f88a34317d54fb0f8a0441d8823151ac52f07b9b76',
+         'AUDIO-02.3R/evidence/forge-patched/btk.class': 'faacde948d28f7d56a5a4116354b80049f63395c39900c85b16edb3bcbcade4d'].each { path, expected ->
+            def f = new File(root, path)
+            if (!f.isFile() || java.security.MessageDigest.getInstance('SHA-256').digest(f.bytes).encodeHex().toString() != expected)
+                throw new GradleException('Missing or mismatched authorized fixture: ' + path)
+        }
+    }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "audiofix",
+    "name": "Audio Fix",
+    "description": "Client-side fix for duplicate OpenAL contexts during audio initialization.",
+    "version": "0.1.0-beta",
+    "mcversion": "1.7.10",
+    "authorList": [
+      "WingMoval"
+    ],
+    "dependencies": []
+  }
+]

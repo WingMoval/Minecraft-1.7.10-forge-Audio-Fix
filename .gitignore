@@ -1,0 +1,16 @@
+.gradle/
+build/
+.idea/
+*.iml
+.vscode/
+run/
+*.log
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*
+local.properties
+fixtures/
+AUDIO-02.3R/
+AUDIO-02.7R/
